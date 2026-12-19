@@ -1,0 +1,21 @@
+{
+  "upload_type": "publication",
+  "publication_type": "other",
+  "title": "Small Plugins for Diagnosing Language-Model Inference: An Initial Hardware-Aware Component Study",
+  "creators": [
+    {
+      "name": "REPLACE BEFORE DEPOSIT: Author Full Name",
+      "affiliation": "REPLACE BEFORE DEPOSIT: Affiliation"
+    }
+  ],
+  "description": "Exploratory sample study and reference implementation of five small plugins for diagnosing inference behavior in a pretrained language model: feed-forward network, attention, residual paths, normalization, and output projection. A sixth plugin generates a GPT-2-specific SystemVerilog control-sequencer sketch from model configuration; it is not a complete inference datapath. The package includes a reproducible smoke-run report, RTL sketch, and machine-readable result snapshot. The pilot used sshleifer/tiny-gpt2 on CPU because the installed PyTorch build did not expose the detected Intel Arc GPU. Results are illustrative and do not establish an optimal configuration or production performance.",
+  "version": "0.1.0",
+  "keywords": [
+    "language models",
+    "inference",
+    "profiling",
+    "hardware optimization",
+    "reproducibility"
+  ],
+  "notes": "Draft metadata. Replace author placeholders, review the description, and select the intended access and reuse license in Zenodo before publication."
+}
